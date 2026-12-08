@@ -1,0 +1,20 @@
+{
+  "name": "threshold_onset",
+  "package": "threshold-onset",
+  "version": "1.0.0",
+  "title": "مكتبة threshold_onset — مكتبة phase0 للغة APL للغة APL",
+  "description": "مكتبة phase0 للغة APL. كلمات عربية للغة APL تلف حزمة phase0.",
+  "entry": "threshold_onset_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "threshold-onset"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "threshold_onset"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-threshold_onset"
+}
